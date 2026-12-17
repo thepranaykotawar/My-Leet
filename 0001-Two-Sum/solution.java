@@ -1,8 +1,9 @@
 import java.util.HashMap;
-//pranay
 class Solution {
     public int[] twoSum(int[] nums, int target) {
         HashMap<Integer, Integer> map = new HashMap<>();
+
+        // T: O(n) , S: O(n)
 
         for (int i = 0; i < nums.length; i++) {
             int need = target - nums[i];
