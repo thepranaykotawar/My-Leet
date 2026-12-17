@@ -1,4 +1,4 @@
-# [1. Two Sum](https://leetcode.com/problems/remove-element/)
+# [1. Two Sum](https://leetcode.com/problems/two-sum/)
 
 **Difficulty**: 🟢 Easy  
 **Tags**: Array, Hash Table
@@ -66,7 +66,7 @@ The sum of `nums[0]` and `nums[1]` is `3 + 3 = 6`, which equals the target. Ther
 ## Solution
 
 - **Language**: Java
-- **Runtime**: 3 ms
+- **Runtime**: 2 ms
 - **Memory**: 46.6 MB
 
 ---
