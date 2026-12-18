@@ -1,7 +1,7 @@
 class Solution {
     public void rotate(int[][] matrix) {
         // transpose
-        // T: O(n) , S: O(n)
+        // T: O(n) , S: O(1)
         int n = matrix.length;
         for (int i=0; i<n; i++){
             for(int j=i+1; j<n; j++){
