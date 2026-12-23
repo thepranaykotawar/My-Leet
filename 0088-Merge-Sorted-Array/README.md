@@ -60,6 +60,8 @@ Note that because m = 0, there are no elements in nums1. The 0 is only there to 
 ## Solution
 
 - **Language**: Java
+- **Runtime**: 4 ms
+- **Memory**: 43.5 MB
 
 ---
 
