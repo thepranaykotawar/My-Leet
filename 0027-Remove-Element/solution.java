@@ -1,16 +1,16 @@
 class Solution {
-    public int removeElement(int[] nums, int val) {
+    public boolean checkIfExist(int[] arr) {
+        
+        //
 
-        int i = 0;
+        Set<Integer> set = new HashSet<>();
 
-        for (int j = 0; j < nums.length; j++) {
-
-            if (nums[j] != val) {
-                nums[i] = nums[j];
-                i++;
+        for ( int num : arr){
+            if (set.contains(2 * num) || (set.contains(num / 2) && (num % 2 == 0))) {
+                return true;
             }
         }
 
-        return i;
+        return false;
     }
 }
