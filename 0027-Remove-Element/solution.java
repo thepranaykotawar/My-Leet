@@ -1,7 +1,7 @@
 class Solution {
     public boolean checkIfExist(int[] arr) {
         
-        //
+        // T: O(n) , S: O(n)
 
         Set<Integer> set = new HashSet<>();
 
@@ -9,6 +9,8 @@ class Solution {
             if (set.contains(2 * num) || (set.contains(num / 2) && (num % 2 == 0))) {
                 return true;
             }
+
+            set.add(num);
         }
 
         return false;
