@@ -67,7 +67,7 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 
 - **Language**: Java
 - **Runtime**: 0 ms
-- **Memory**: 42.1 MB
+- **Memory**: 42 MB
 
 ---
 
