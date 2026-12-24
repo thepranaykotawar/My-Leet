@@ -66,6 +66,8 @@ It does not matter what you leave beyond the returned k (hence they are undersco
 ## Solution
 
 - **Language**: Java
+- **Runtime**: 0 ms
+- **Memory**: 42.1 MB
 
 ---
 
