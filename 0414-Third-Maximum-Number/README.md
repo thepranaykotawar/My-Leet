@@ -57,8 +57,8 @@ The third distinct maximum is 1.
 ## Solution
 
 - **Language**: Java
-- **Runtime**: 2 ms
-- **Memory**: 42.5 MB
+- **Runtime**: 1 ms
+- **Memory**: 41.8 MB
 
 ---
 
