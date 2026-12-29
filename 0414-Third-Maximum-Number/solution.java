@@ -13,7 +13,7 @@ class Solution {
             j--;
         }
 
-        int count = 0;
+        int count = 1;
 
         for(int k = 1; k < nums.length; k++){
             if(nums[k] != nums[k - 1]){
