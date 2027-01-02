@@ -68,6 +68,8 @@ Example 4:
 ## Solution
 
 - **Language**: Java
+- **Runtime**: 0 ms
+- **Memory**: 41.9 MB
 
 ---
 
